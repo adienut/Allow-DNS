@@ -1,0 +1,248 @@
+@@||app-measurement.com^$important
+!@@||*api*^$important
+@@||*lg*^$important
+||*.cn^$important
+@@||*sabeen*^$important
+! Allow License Check for Digital Games / NSO
+!@@||tigers.p01.lp1.dragons.nintendo.net^
+!@@||dragons.p01.lp1.dragons.nintendo.net^$important
+@@||*^$client='192.168.1.23'
+||vpnv.shop^$important
+@@||appostropheanalytics.herokuapp.com^$important
+@@||liffsdk.line-scdn.net^$important
+@@||app-analytics-services.com^$client='171.97.33.178'
+! ==========================================
+! AdGuard Home Custom Filtering Rules (Whitelist)
+! ==========================================
+! [span_0](start_span)Microsoft & Windows Update[span_0](end_span)
+@@||dl.delivery.mp.microsoft.com^
+@@||download.microsoft.com^
+@@||microsoft.com^
+@@||update.microsoft.com^
+@@||windowsupdate.com^
+! [span_1](start_span)Cloudflare[span_1](end_span)
+@@||1.0.0.1^
+@@||1.1.1.1^
+@@||cloudflare.com^
+@@||cloudflareinsights.com^
+@@||production.cloudflare.docker.com^
+@@||static.cloudflareinsights.com^
+@@||time.cloudflare.com^
+! [span_2](start_span)Ubuntu/Debian Linux[span_2](end_span)
+@@||archive.ubuntu.com^
+@@||deb.debian.org^
+@@||ftp.debian.org^
+@@||keyserver.ubuntu.com^
+@@||ntp.ubuntu.com^
+@@||releases.ubuntu.com^
+@@||security.debian.org^
+@@||security.ubuntu.com^
+@@||th.archive.ubuntu.com^
+! [span_3](start_span)NVIDIA[span_3](end_span)
+@@||accounts.nvidia.com^
+@@||download.nvidia.com^
+@@||events.nvidia.com^
+@@||gfe.nvidia.com^
+@@||international-gfe.nvidia.com^
+@@||nvidia.com^
+@@||nvidia.custhelp.com^
+@@||ota.nvidia.com^
+! [span_4](start_span)Discord[span_4](end_span)
+@@||dis.gd^
+@@||discord.com^
+@@||discord.gg^
+@@||discord.gift^
+@@||discord.media^
+@@||discordapp.com^
+@@||discordapp.net^
+@@||discordstatus.com^
+! [span_5](start_span)TP-Link[span_5](end_span)
+@@||tp-link.com^
+@@||tp-link.net^
+@@||tplinkcloud.com^
+@@||tplinkdevices.com^
+@@||tplinkdns.com^
+@@||tplinknbu.com^
+@@||tplinkra.com^
+! [span_6](start_span)ASUS/Trend Micro[span_6](end_span)
+@@||asus.com^
+@@||asuscomm.com^
+@@||nw-dlcdnet.asus.com^
+@@||nws.asus.com^
+@@||security.asus.com^
+@@||tm.asus.com^
+@@||trendmicro.com^
+! [span_7](start_span)NTP/Time Servers[span_7](end_span)
+@@||pool.ntp.org^
+@@||time.google.com^
+@@||time.windows.com^
+! [span_8](start_span)Docker & Container Registries[span_8](end_span)
+@@||auth.docker.io^
+@@||docker.com^
+@@||docker.io^
+@@||gcr.io^
+@@||ghcr.io^ 
+@@||quay.io^
+@@||registry-1.docker.io^
+! [span_9](start_span)GitHub[span_9](end_span)
+@@||api.github.com^
+@@||github.com^
+@@||github.githubassets.com^
+@@||githubassets.com^
+@@||githubusercontent.com^
+@@||objects.githubusercontent.com^
+! [span_10](start_span)AWS/CloudFront/CDN[span_10](end_span)
+@@||amazonaws.com^
+@@||cloudfront.net^
+@@||s3.amazonaws.com^
+! [span_11](start_span)Let's Encrypt (SSL)[span_11](end_span)
+@@||e1.o.lencr.org^
+@@||letsencrypt.org^
+@@||ocsp.int-x3.letsencrypt.org^
+@@||r3.o.lencr.org^
+! [span_12](start_span)DNS Resolvers[span_12](end_span)
+@@||dns.cloudflare.com^
+@@||dns.google^
+! [span_13](start_span)Connectivity Check[span_13](end_span)
+@@||captive.apple.com^
+@@||connectivitycheck.gstatic.com^
+! [span_14](start_span)Python / Node.js Package Managers[span_14](end_span)
+@@||files.pythonhosted.org^
+@@||nodejs.org^
+@@||pypi.org^
+@@||registry.npmjs.org^
+! [span_15](start_span)Apple / iCloud[span_15](end_span)
+@@||aaplimg.com^
+@@||apple-dns.net^
+@@||apple.com^
+@@||applecdn.net^
+@@||icloud.com^
+@@||mzstatic.com^
+! [span_16](start_span)Steam / Valve[span_16](end_span)
+@@||akamaihd.net^
+@@||steam-chat.com^
+@@||steamcommunity.com^
+@@||steamgames.com^
+@@||steampowered.com^
+@@||steamstatic.com^
+@@||valvesoftware.com^
+! [span_17](start_span)Home Assistant / Nabu Casa[span_17](end_span)
+@@||hass.io^
+@@||home-assistant.io^
+@@||nabu.casa^
+! [span_18](start_span)Synology / NAS[span_18](end_span)
+@@||ds.synology.com^
+@@||myds.me^
+@@||quickconnect.to^
+@@||synology.com^
+@@||synology.me^
+! [span_19](start_span)Proxmox VE[span_19](end_span)
+@@||download.proxmox.com^
+@@||enterprise.proxmox.com^
+@@||no-subscription.proxmox.com^
+@@||proxmox.com^
+! [span_20](start_span)Google / Android[span_20](end_span)
+@@||android.com^
+@@||google.com^
+@@||googleapis.com^
+@@||googleusercontent.com^
+@@||googlevideo.com^
+@@||gstatic.com^
+@@||gvt1.com^
+@@||gvt2.com^
+! [span_21](start_span)Xiaomi/MIUI[span_21](end_span)
+@@||api.io.mi.com^
+@@||bigota.d.miui.com^
+@@||global.push.mi.com^
+@@||iot.io.mi.com^
+@@||mi.com^
+@@||micloud.xiaomi.net^
+@@||mijia.xiaomi.com^
+@@||miui.com^
+@@||smarthome.ic.mi.com^
+@@||static.io.mi.com^
+@@||update.miui.com^
+@@||xiaomi.com^
+! [span_22](start_span)Tuya Smart Home[span_22](end_span)
+@@||a1.tuyaeu.com^
+@@||a2.tuyaeu.com^
+@@||airtake.com^
+@@||nebula.tuya.com^
+@@||smartlife.com^
+@@||tuya.com^
+@@||tuyacloud.com^
+@@||tuyaeu.com^
+@@||tuyain.com^
+@@||tuyaus.com^
+! [span_23](start_span)Samsung / SmartThings[span_23](end_span)
+@@||fota.samsungmobile.com^
+@@||globalwifi.samsung.com^
+@@||otn.samsungmobile.com^
+@@||samsung.com^
+@@||samsungaccount.com^
+@@||samsungcloud.com^
+@@||samsungdm.com^
+@@||samsungelectronics.com^
+@@||samsungiotcloud.com^
+@@||samsungknox.com^
+@@||samsungosp.com^
+@@||samsungsmartthings.com^
+@@||smartthings.com^
+! [span_24](start_span)Finance / Crypto[span_24](end_span)
+@@||api.coingecko.com^
+@@||query1.finance.yahoo.com^
+@@||www.finnomena.com^
+! [span_25](start_span)Monitoring & Observability[span_25](end_span)
+@@||dl.influxdata.com^
+@@||grafana-plugins.io^
+@@||grafana.com^
+@@||grafana.net^
+@@||influxdata.com^
+@@||node-exporter.io^
+@@||packages.grafana.com^
+@@||prometheus.io^
+@@||repos.influxdata.com^
+! [span_26](start_span)Networking / VPN[span_26](end_span)
+@@||controlplane.tailscale.com^
+@@||downloads.openwrt.org^
+@@||log.tailscale.io^
+@@||login.tailscale.com^
+@@||openvpn.net^
+@@||openwrt.org^
+@@||pkgs.tailscale.com^
+@@||tailscale.com^
+@@||wireguard.com^
+! [span_27](start_span)Certificate / PKI[span_27](end_span)
+@@||acme-staging-v02.api.letsencrypt.org^
+@@||acme-v02.api.letsencrypt.org^
+@@||buypass.com^
+@@||crl.sectigo.com^
+@@||crt.sh^
+@@||ocsp.digicert.com^
+@@||ocsp.sectigo.com^
+@@||zerossl.com^
+! [span_28](start_span)Container/Kubernetes[span_28](end_span)
+@@||balena.io^
+@@||charts.helm.sh^
+@@||dl.k8s.io^
+@@||get.helm.sh^
+@@||helm.sh^
+@@||k8s.gcr.io^
+@@||portainer.iflops.com^
+@@||portainer.io^
+@@||registry.k8s.io^
+@@||storage.googleapis.com^
+! [span_29](start_span)OS/Virtualization[span_29](end_span)
+@@||almalinux.org^
+@@||alpinelinux.org^
+@@||centos.org^
+@@||dl-cdn.alpinelinux.org^
+@@||dl.rockylinux.org^
+@@||download.fedoraproject.org^
+@@||fedoraproject.org^
+@@||images.linuxcontainers.org^
+@@||linuxcontainers.org^
+@@||mirror.centos.org^
+@@||opensuse.org^
+@@||repo.almalinux.org^
+@@||rockylinux.org^
